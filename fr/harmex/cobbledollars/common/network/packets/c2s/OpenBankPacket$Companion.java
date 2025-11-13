@@ -1,0 +1,25 @@
+/*    */ package fr.harmex.cobbledollars.common.network.packets.c2s;
+/*    */ 
+/*    */ import kotlin.Metadata;
+/*    */ import kotlin.jvm.internal.DefaultConstructorMarker;
+/*    */ import kotlin.jvm.internal.Intrinsics;
+/*    */ import net.minecraft.class_2960;
+/*    */ import net.minecraft.class_9129;
+/*    */ import org.jetbrains.annotations.NotNull;
+/*    */ 
+/*    */ @Metadata(mv = {2, 0, 0}, k = 1, xi = 48, d1 = {"\000\"\n\002\030\002\n\002\020\000\n\002\b\002\n\002\030\002\n\000\n\002\030\002\n\002\b\002\n\002\030\002\n\002\b\005\b\003\030\0002\0020\001B\t\b\002¢\006\004\b\002\020\003J\025\020\007\032\0020\0062\006\020\005\032\0020\004¢\006\004\b\007\020\bR\027\020\n\032\0020\t8\006¢\006\f\n\004\b\n\020\013\032\004\b\f\020\r¨\006\016"}, d2 = {"Lfr/harmex/cobbledollars/common/network/packets/c2s/OpenBankPacket$Companion;", "", "<init>", "()V", "Lnet/minecraft/class_9129;", "buffer", "Lfr/harmex/cobbledollars/common/network/packets/c2s/OpenBankPacket;", "decode", "(Lnet/minecraft/class_9129;)Lfr/harmex/cobbledollars/common/network/packets/c2s/OpenBankPacket;", "Lnet/minecraft/class_2960;", "ID", "Lnet/minecraft/class_2960;", "getID", "()Lnet/minecraft/class_2960;", "common"})
+/*    */ public final class Companion {
+/*    */   private Companion() {}
+/*    */   
+/*    */   @NotNull
+/*    */   public final class_2960 getID() {
+/* 16 */     return OpenBankPacket.access$getID$cp(); } @NotNull
+/* 17 */   public final OpenBankPacket decode(@NotNull class_9129 buffer) { Intrinsics.checkNotNullParameter(buffer, "buffer"); Intrinsics.checkNotNullExpressionValue(buffer.method_10790(), "readUUID(...)"); return new OpenBankPacket(buffer.method_10790()); }
+/*    */ 
+/*    */ }
+
+
+/* Location:              C:\Users\carar\AppData\Roaming\ModrinthApp\profiles\COBBLEVERSE - Pokemon Adventure [Cobblemon]\mods\CobbleDollars-fabric-2.0.0+Beta-5.1+1.21.1.jar!\fr\harmex\cobbledollars\common\network\packets\c2s\OpenBankPacket$Companion.class
+ * Java compiler version: 21 (65.0)
+ * JD-Core Version:       1.1.3
+ */
